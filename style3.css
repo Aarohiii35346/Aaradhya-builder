@@ -1,0 +1,53 @@
+body {
+    font-family: arial,sans-serif;
+    background-color:white;
+    padding: 20px;
+
+}
+
+h1{
+    text-align: center;
+    color: black;
+}
+.subtitle{
+    text-align: center;
+    color: black;
+}
+.gallery{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 20px;
+}
+.card{
+    overflow: hidden;
+    text-align: center;
+    background-color: blanchedalmond;
+    border: 3px solid blanchedalmond;
+    border-radius: 20px;
+    padding:20px ;
+    display: flex;
+    flex-direction: column;
+}
+.card img{
+    object-fit: contain;
+    background-color: white;
+    display: block;
+    width: 100%;
+    height: 200px;
+}
+.card h2{
+    margin: 12px 0 1px;
+}
+.card p{
+    margin: 5px 0 15px;
+}
+.card hover{
+    transform: scale(1.08)
+
+}
+/*tablet*/
+@media (max-widht:480px){
+    .gallery{
+        grid-template-columns: 1,1fr;
+    }
+}

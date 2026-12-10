@@ -1,0 +1,31 @@
+body{
+    background-color:light pink;
+    background-image:url(computerp.webp);
+    background-repeat:no-repeat;
+    background-position:center;
+    background: size 500px;
+}
+.card{
+    background-color: blanchedalmond;
+    width: 350px;
+    padding: 20px;
+    margin: 50px;
+    border: 5px solid black;
+    border: radius 10px;
+    box-shadow:5px 50px 10px white pink;
+
+}
+#name{
+    color: blanchedalmond;
+    text-align: center;
+}
+a:hover{
+    color: black;
+
+}
+h2{
+    color:black;
+}
+
+
+

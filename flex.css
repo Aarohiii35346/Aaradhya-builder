@@ -1,0 +1,21 @@
+.container{
+    display: flex ;
+    justify-content:space-evenly;
+}
+.box {
+    width: 200;
+    height: 200;
+    background-color: blanchedalmond;
+    padding: 15px;
+    gap:100px;
+    background-color: pink;
+    padding-top:20px;
+    border-width:20px;
+    border: 20px;
+    border-color: black;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+
+    
+}
